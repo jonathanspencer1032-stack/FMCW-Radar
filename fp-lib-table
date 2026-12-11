@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "mca1-24MH_footprint") (type "KiCad") (uri "${KIPRJMOD}/components/MCA1-24MH/mca1-24MH_footprint.pretty") (options "") (descr ""))
+	(lib (name "SE2433T") (type "KiCad") (uri "${KIPRJMOD}/components/SE2433T/SE2433T.pretty") (options "") (descr ""))
+	(lib (name "PD2425J5050S2HF") (type "KiCad") (uri "${KIPRJMOD}/components/PD2425J5050S2HF") (options "") (descr ""))
+)

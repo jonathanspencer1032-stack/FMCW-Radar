@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Editor history
+.history/
+
+# Python
+.venv/
+__pycache__/
+
+# KiCad
+*.lck
+*.kicad_prl
+*-backups/
+fp-info-cache
+*.bak
+
+# LTspice outputs
+*.raw
+*.log
