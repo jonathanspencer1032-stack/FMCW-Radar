@@ -3,4 +3,6 @@
 	(lib (name "mca1-24MH_footprint") (type "KiCad") (uri "${KIPRJMOD}/components/MCA1-24MH/mca1-24MH_footprint.pretty") (options "") (descr ""))
 	(lib (name "SE2433T") (type "KiCad") (uri "${KIPRJMOD}/components/SE2433T/SE2433T.pretty") (options "") (descr ""))
 	(lib (name "PD2425J5050S2HF") (type "KiCad") (uri "${KIPRJMOD}/components/PD2425J5050S2HF") (options "") (descr ""))
+	(lib (name "SKY65405-21_footprints") (type "KiCad") (uri "${KIPRJMOD}/components/SKY65405_21/SKY65405-21_footprints") (options "") (descr ""))
+	(lib (name "MAX2750AUA_footprints") (type "KiCad") (uri "${KIPRJMOD}/components/MAX2750AUA_/MAX2750AUA_footprints") (options "") (descr ""))
 )
