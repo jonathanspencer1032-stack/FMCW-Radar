@@ -4449,7 +4449,7 @@
 				)
 			)
 		)
-		(property "Value" "1"
+		(property "Value" "1k"
 			(at 100.33 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5266,7 +5266,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1"
+		(property "Value" "~"
 			(at 275.59 171.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6152,7 +6152,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1"
+		(property "Value" "~"
 			(at 288.29 105.4099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7101,7 +7101,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1"
+		(property "Value" "~"
 			(at 288.29 171.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7183,7 +7183,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1"
+		(property "Value" "~"
 			(at 275.59 105.4099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7274,7 +7274,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MAX2750AUA_:SOP65P490X110-8N"
+		(property "Footprint" "MAX2750AUA_footprints:SOP65P490X110-8N"
 			(at 162.56 111.76 0)
 			(hide yes)
 			(show_name no)
