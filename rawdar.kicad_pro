@@ -511,13 +511,72 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "name": "50_ohm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
       }
     ],
     "meta": {
       "version": 5
     },
     "net_colors": null,
-    "netclass_assignments": null,
+    "netclass_assignments": {
+      "/RX/tx_ref": [
+        "50_ohm"
+      ],
+      "Net-(C11-Pad2)": [
+        "50_ohm"
+      ],
+      "Net-(C16-Pad2)": [
+        "50_ohm"
+      ],
+      "Net-(C41-Pad2)": [
+        "50_ohm"
+      ],
+      "Net-(C45-Pad2)": [
+        "50_ohm"
+      ],
+      "Net-(J4-In)": [
+        "50_ohm"
+      ],
+      "Net-(J5-In)": [
+        "50_ohm"
+      ],
+      "Net-(U10-INPUT)": [
+        "50_ohm"
+      ],
+      "Net-(U10-OUT1)": [
+        "50_ohm"
+      ],
+      "Net-(U10-OUT2)": [
+        "50_ohm"
+      ],
+      "Net-(U2-OUT)": [
+        "50_ohm"
+      ],
+      "Net-(U6-RF_IN)": [
+        "50_ohm"
+      ],
+      "Net-(U6-RF_OUT)": [
+        "50_ohm"
+      ],
+      "Net-(U8-RFIN)": [
+        "50_ohm"
+      ],
+      "Net-(U8-RFOUT)": [
+        "50_ohm"
+      ],
+      "Net-(U9-RFIN)": [
+        "50_ohm"
+      ],
+      "Net-(U9-RFOUT)": [
+        "50_ohm"
+      ]
+    },
     "netclass_patterns": []
   },
   "pcbnew": {
