@@ -1299,6 +1299,219 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:R_Potentiometer"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "RV"
+				(at -4.445 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_Potentiometer"
+				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Potentiometer"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Type" "POT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=r0 2=wiper 3=r1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "resistor variable"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Potentiometer*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Potentiometer_0_1"
+				(rectangle
+					(start 1.016 2.54)
+					(end -1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.143 0) (xy 2.286 0.508) (xy 2.286 -0.508) (xy 1.143 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 1.524 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Potentiometer_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "MCA1-24MH:mca1-24mh"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2228,6 +2441,12 @@
 		(uuid "599c18ac-30b5-49cd-8921-bbed7c3999ec")
 	)
 	(junction
+		(at 214.63 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5ec30539-070c-444c-90b8-b65401dddafe")
+	)
+	(junction
 		(at 256.54 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2342,6 +2561,12 @@
 		(uuid "e317d2b8-d673-458d-adca-06e22f1cf6bd")
 	)
 	(junction
+		(at 226.06 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e4630276-f80f-4017-ae89-fed4acb240e7")
+	)
+	(junction
 		(at 118.11 138.43)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2365,6 +2590,10 @@
 		(color 0 0 0 0)
 		(uuid "fc602e17-6f5f-448f-8df9-a32956d3d37c")
 	)
+	(no_connect
+		(at 229.87 165.1)
+		(uuid "e591e75d-efd9-4377-aaba-87e86ae1ed95")
+	)
 	(wire
 		(pts
 			(xy 160.02 143.51) (xy 165.1 143.51)
@@ -2374,6 +2603,16 @@
 			(type default)
 		)
 		(uuid "0026dca2-50dd-4e0f-bc0d-ddf53d520f58")
+	)
+	(wire
+		(pts
+			(xy 214.63 153.67) (xy 217.17 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "021cd665-7240-4ffd-8c61-7909d53424da")
 	)
 	(wire
 		(pts
@@ -2497,6 +2736,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 153.67) (xy 226.06 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2585cfb1-1eff-4330-bec4-fcc414f90c34")
+	)
+	(wire
+		(pts
 			(xy 358.14 130.81) (xy 355.6 130.81)
 		)
 		(stroke
@@ -2554,6 +2803,16 @@
 			(type default)
 		)
 		(uuid "31672262-529e-469b-a05c-e7bcd74511b3")
+	)
+	(wire
+		(pts
+			(xy 214.63 165.1) (xy 214.63 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36589afd-e468-422c-a56c-819e1596a82b")
 	)
 	(wire
 		(pts
@@ -2664,6 +2923,16 @@
 			(type default)
 		)
 		(uuid "50e5cf5e-071a-486d-8351-2e3f3275e78d")
+	)
+	(wire
+		(pts
+			(xy 222.25 165.1) (xy 214.63 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56765f12-5f91-47f3-8563-711d3be3efea")
 	)
 	(wire
 		(pts
@@ -2827,7 +3096,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 153.67) (xy 213.36 153.67)
+			(xy 209.55 153.67) (xy 214.63 153.67)
 		)
 		(stroke
 			(width 0)
@@ -3117,6 +3386,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 153.67) (xy 232.41 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1bcf424-95bf-40e1-9230-3b40239407e2")
+	)
+	(wire
+		(pts
 			(xy 160.02 118.11) (xy 160.02 116.84)
 		)
 		(stroke
@@ -3127,7 +3406,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 153.67) (xy 232.41 153.67)
+			(xy 224.79 153.67) (xy 226.06 153.67)
 		)
 		(stroke
 			(width 0)
@@ -4182,7 +4461,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm"
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 342.9 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -5258,7 +5537,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm"
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 313.69 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -5320,6 +5599,122 @@
 				(path "/fc90b9b1-505b-4f5d-b974-5c65de4627ab/85525045-c589-46a7-91bc-d6596d30232a"
 					(reference "U11")
 					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Potentiometer")
+		(at 226.06 165.1 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3c0351f3-35b2-40a7-8e1a-51b06a92571c")
+		(property "Reference" "RV1"
+			(at 226.06 168.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R_Potentiometer"
+			(at 226.06 171.45 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Potentiometer_SMD:Potentiometer_Bourns_TC33X_Vertical"
+			(at 226.06 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Potentiometer"
+			(at 226.06 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "R"
+			(at 226.06 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" "POT"
+			(at 226.06 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=r0 2=wiper 3=r1"
+			(at 226.06 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "70814b9e-d6da-4600-86c2-295e26d5e838")
+		)
+		(pin "2"
+			(uuid "b0cba2eb-14f2-4883-a04b-449a381e5479")
+		)
+		(pin "3"
+			(uuid "afe25fbc-adcb-4b9d-b9db-62dc3cd7ef44")
+		)
+		(instances
+			(project "rawdar"
+				(path "/fc90b9b1-505b-4f5d-b974-5c65de4627ab/85525045-c589-46a7-91bc-d6596d30232a"
+					(reference "RV1")
+					(unit 1)
 				)
 			)
 		)
@@ -5668,7 +6063,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm"
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 289.56 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -6610,89 +7005,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:L")
-		(at 95.25 106.68 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "87d56473-7748-4d29-9dc1-b00ae93aa452")
-		(property "Reference" "L2"
-			(at 96.52 105.4099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1.8n"
-			(at 96.52 107.9499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Inductor_SMD:L_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
-			(at 95.25 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 95.25 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Inductor"
-			(at 95.25 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "bd6328e0-87a6-487b-9c91-0b76d66534db")
-		)
-		(pin "1"
-			(uuid "2d916717-0949-4201-a2bd-95088c40a2d5")
-		)
-		(instances
-			(project "rawdar"
-				(path "/fc90b9b1-505b-4f5d-b974-5c65de4627ab/85525045-c589-46a7-91bc-d6596d30232a"
-					(reference "L2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 105.41 118.11 0)
 		(unit 1)
@@ -7408,7 +7720,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 217.17 153.67 270)
+		(at 220.98 153.67 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7418,7 +7730,7 @@
 		(dnp no)
 		(uuid "b702c173-e2c7-4efb-b757-5fe670f77c75")
 		(property "Reference" "R37"
-			(at 217.424 150.876 90)
+			(at 221.234 150.876 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7428,7 +7740,7 @@
 			)
 		)
 		(property "Value" "20k"
-			(at 217.17 156.21 90)
+			(at 220.98 156.21 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7438,7 +7750,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 217.17 151.892 90)
+			(at 220.98 151.892 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7449,7 +7761,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 217.17 153.67 0)
+			(at 220.98 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7460,7 +7772,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 217.17 153.67 0)
+			(at 220.98 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7921,7 +8233,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:SMA_Samtec_SMA-J-P-H-ST-EM1_EdgeMount"
+		(property "Footprint" "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
 			(at 22.86 138.43 0)
 			(hide yes)
 			(show_name no)
