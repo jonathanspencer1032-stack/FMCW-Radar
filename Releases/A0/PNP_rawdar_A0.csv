@@ -4,7 +4,7 @@ Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
 "C2","0.1uF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",142.138400,-86.654000,0.000000,top
 "C3","1u","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",146.393000,-93.054800,-90.000000,top
 "C4","100n","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",144.716600,-93.054800,-90.000000,top
-"C10","100n","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",172.923200,-99.263200,0.000000,top
+"C10","100n","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",173.898400,-100.166800,-90.000000,top
 "C11","100p","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",157.478553,-95.950400,0.000000,top
 "C12","100p","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",156.656199,-103.721700,90.000000,top
 "C13","100p","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",147.726400,-103.722800,90.000000,top

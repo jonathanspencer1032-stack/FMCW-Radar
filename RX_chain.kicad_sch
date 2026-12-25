@@ -2447,6 +2447,12 @@
 		(uuid "5ec30539-070c-444c-90b8-b65401dddafe")
 	)
 	(junction
+		(at 95.25 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5f1dfa96-4e04-42fc-9e03-8052c3429012")
+	)
+	(junction
 		(at 256.54 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2577,12 +2583,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ef8f23d3-833a-4a1a-8214-c12feb451134")
-	)
-	(junction
-		(at 95.25 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fc59ecd8-a19b-4b02-81b2-b40b2543bea8")
 	)
 	(junction
 		(at 300.99 133.35)
@@ -2763,26 +2763,6 @@
 			(type default)
 		)
 		(uuid "2627884d-d6b3-417c-8f75-861ecfc6dbdb")
-	)
-	(wire
-		(pts
-			(xy 95.25 100.33) (xy 95.25 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "270f81fb-eb84-407e-82e9-4535ae06b6c1")
-	)
-	(wire
-		(pts
-			(xy 95.25 110.49) (xy 95.25 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2945c30b-383b-4b4c-965f-3070d20ce303")
 	)
 	(wire
 		(pts
@@ -3336,6 +3316,16 @@
 	)
 	(wire
 		(pts
+			(xy 95.25 121.92) (xy 95.25 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8e4af90-2581-406b-9f39-22d13b600b03")
+	)
+	(wire
+		(pts
 			(xy 281.94 130.81) (xy 276.86 130.81)
 		)
 		(stroke
@@ -3523,6 +3513,16 @@
 			(type default)
 		)
 		(uuid "d0eb6e50-01c4-4b14-ba0b-ca9ff774404f")
+	)
+	(wire
+		(pts
+			(xy 95.25 100.33) (xy 95.25 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d20f7056-7d80-430e-98d1-3f0ebe213e6a")
 	)
 	(wire
 		(pts
@@ -3736,16 +3736,6 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 116.84) (xy 95.25 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f9e8adc8-75a8-4c18-84ea-b9692dcc1298")
-	)
-	(wire
-		(pts
 			(xy 93.98 138.43) (xy 104.14 138.43)
 		)
 		(stroke
@@ -3783,6 +3773,16 @@
 			(type default)
 		)
 		(uuid "fdf81368-d65e-4d76-a766-fd8ceb3ada51")
+	)
+	(wire
+		(pts
+			(xy 95.25 129.54) (xy 95.25 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff298001-617b-47fe-aef3-ff1f0116d8d8")
 	)
 	(label "a_gnd"
 		(at 330.2 144.78 0)
@@ -7398,6 +7398,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 215.9 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a75ead95-d04f-4bb4-ad6a-32e9113029b1")
+		(property "Reference" "#PWR078"
+			(at 215.9 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 215.9 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.9 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 215.9 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "010a11e7-8fa2-43db-a713-32130f092a88")
+		)
+		(instances
+			(project "rawdar"
+				(path "/fc90b9b1-505b-4f5d-b974-5c65de4627ab/85525045-c589-46a7-91bc-d6596d30232a"
+					(reference "#PWR078")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 270.51 135.89 270)
 		(mirror x)
@@ -8670,6 +8747,89 @@
 			(project "rawdar"
 				(path "/fc90b9b1-505b-4f5d-b974-5c65de4627ab/85525045-c589-46a7-91bc-d6596d30232a"
 					(reference "TP11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 95.25 125.73 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f576054e-f927-4819-b9cd-adaa18767e26")
+		(property "Reference" "L2"
+			(at 96.52 124.4599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1.8n"
+			(at 96.52 126.9999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+			(at 95.25 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Inductor"
+			(at 95.25 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8cdff835-e1b6-4378-bf24-5bcfd73ad888")
+		)
+		(pin "1"
+			(uuid "9089f846-705c-49d1-90d2-418de2af07c1")
+		)
+		(instances
+			(project "rawdar"
+				(path "/fc90b9b1-505b-4f5d-b974-5c65de4627ab/85525045-c589-46a7-91bc-d6596d30232a"
+					(reference "L2")
 					(unit 1)
 				)
 			)

@@ -1,12 +1,12 @@
 [Home](../../../../README.md) |
 [Hardware Revisions](../../../../markdown/Hardware%20Revisions.md)
 # rawdar Revision A0
-### 2026-12-21
+### 2026-12-24
 ### Jonathan Spencer
 
 ## Overview/Purpose
 
-Initial Release. 
+Initial Release
 
 ## Manifest
 - ["SCH_rawdar_A0.pdf"]("SCH_rawdar_A0.pdf"): Schematic of the PCB
