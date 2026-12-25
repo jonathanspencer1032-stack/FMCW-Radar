@@ -60,9 +60,9 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
-          "min_island_area": 0.0013161349,
-          "min_thickness": 0.25,
+          "min_clearance": 0.1,
+          "min_island_area": 10.0,
+          "min_thickness": 0.1,
           "pad_connection": 1,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
@@ -170,7 +170,7 @@
           "td_onpthpad": true,
           "td_onroundshapesonly": false,
           "td_onsmdpad": true,
-          "td_ontrackend": false,
+          "td_ontrackend": true,
           "td_onvia": true
         }
       ],
@@ -526,13 +526,13 @@
         "wire_width": 6
       },
       {
-        "clearance": 0.1001,
+        "clearance": 0.2,
         "diff_pair_width": 0.1064,
         "name": "50_ohm",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2062,
+        "track_width": 0.2916,
         "tuning_profile": ""
       }
     ],
@@ -560,6 +560,9 @@
         "50_ohm"
       ],
       "Net-(J5-In)": [
+        "50_ohm"
+      ],
+      "Net-(M1-RF)": [
         "50_ohm"
       ],
       "Net-(U10-INPUT)": [

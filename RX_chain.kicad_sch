@@ -2986,7 +2986,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 138.43) (xy 134.62 138.43)
+			(xy 130.81 138.43) (xy 134.62 138.43)
 		)
 		(stroke
 			(width 0)
@@ -3226,7 +3226,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 138.43) (xy 125.73 138.43)
+			(xy 118.11 138.43) (xy 123.19 138.43)
 		)
 		(stroke
 			(width 0)
@@ -3860,6 +3860,40 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
+		(at 130.81 138.43 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "90a2cf30-0dc0-4460-883a-79860172ff49")
+		(property "Netclass" "50_ohm"
+			(at 129.032 142.494 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 17.78 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
 		(at 49.53 138.43 180)
 		(fields_autoplaced yes)
 		(effects
@@ -4033,7 +4067,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 129.54 138.43 270)
+		(at 127 138.43 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -4044,7 +4078,7 @@
 		(dnp no)
 		(uuid "017e67e8-c657-49f1-bb3d-45cfce7b5197")
 		(property "Reference" "C41"
-			(at 126.238 141.732 90)
+			(at 123.698 141.732 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4055,7 +4089,7 @@
 			)
 		)
 		(property "Value" "100p"
-			(at 126.238 143.51 90)
+			(at 123.698 143.51 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4066,7 +4100,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 125.73 137.4648 0)
+			(at 123.19 137.4648 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4077,7 +4111,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 138.43 0)
+			(at 127 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4088,7 +4122,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 129.54 138.43 0)
+			(at 127 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
