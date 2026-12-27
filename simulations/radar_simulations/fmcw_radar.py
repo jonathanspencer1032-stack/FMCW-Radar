@@ -6,16 +6,16 @@ import math
 
 fs_rf = 200*(10**6) #samples / second
 t_end = 0.015 #seconds
-t_chirp =0.010 #seconds
+t_chirp = 0.010 #seconds
 num_samples = math.floor(t_end* fs_rf) # num samples in simulation
 
 c=3*10**8 #speed of light m/s
 bandw = 50*(10**6) #bandwidth in Hz
-chirp_slope = bandw / t_end #chirp slope
+chirp_slope = bandw / t_chirp #chirp slope
 
 t_v = np.linspace(0, t_end, num_samples) #array of 1 second samples
 
-target_distances = [50] #meters 
+target_distances = [60, 80] #meters 
 
 #create chirp, assume baseband
 f0=0 #hz
@@ -61,7 +61,6 @@ if_v = tx_v * rx_v
 
 #fourier transform
 if_fv = fft.fft(if_v)
-
 
 #range transmform
 range_v = (if_fv * c) / (2*chirp_slope)
